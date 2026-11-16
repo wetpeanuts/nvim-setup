@@ -19,6 +19,7 @@ Various configs I personally use in my dev environments.
 | `folke/tokyonight.nvim`         | Color scheme (Enabled)                         |
 | `nvim-treesitter/nvim-treesitter` | Syntax tree parser                           |
 | `nickjvandyke/opencode.nvim`     | OpenCode AI assistant integration            |
+| `tpope/vim-fugitive`             | Git integration, diff view (`<leader>gd` toggles) |
 
 ### LSP support
 
