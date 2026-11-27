@@ -75,10 +75,12 @@ Note that some configs might require manual update based on environment (e.g. pr
 $ cd ~ && ln -s <repo_root>/tmux/tmux.conf .tmux.conf
 ```
 
-There is also a convenience script `tmux/default_session.sh` to init default tmux session
-or attach to existing one. The script creates a session named after CWD, with 3 default panes:
+There is also a convenience script `tmux/dev_session.sh` to init default tmux session
+or attach to existing one. The script creates a session named after CWD with a single shell pane.
+
+Another `tmux/dev_session_2` creates (or attaches) a session names after CWD with 3 default panes:
 
 - nvim
 - opencode
-- bash
+- shell
 
