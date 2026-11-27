@@ -20,6 +20,7 @@ Various configs I personally use in my dev environments.
 | `nvim-treesitter/nvim-treesitter` | Syntax tree parser                           |
 | `nickjvandyke/opencode.nvim`     | OpenCode AI assistant integration            |
 | `tpope/vim-fugitive`             | Git integration, diff view (`<leader>gd` toggles) |
+| `FabijanZulj/blame.nvim`         | Git blame side pane (`<leader>bl` toggles)        |
 
 ### LSP support
 
