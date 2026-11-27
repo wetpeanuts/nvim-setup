@@ -13,6 +13,9 @@ if not vim.loop.fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
+local env_utils = require("common_utils.env")
+env_utils.init()
+
 -- Basic settings
 vim.o.number = true             -- Show line numbers
 vim.o.relativenumber = true     -- Relative line numbers
@@ -23,6 +26,12 @@ vim.o.smartindent = true        -- Auto-indent new lines
 vim.o.wrap = false              -- Disable line wrap
 vim.o.cursorline = true         -- Highlight current line
 vim.o.termguicolors = true      -- Enable true color support
+
+local use_tabs = os.getenv("NVIM_USE_TABS") or "0"
+if use_tabs == "1" then
+  vim.opt.expandtab = false -- Use actual tab characters
+  vim.opt.softtabstop = 4   -- Number of columns when pressing Tab
+end
 
 vim.o.completeopt = "menu,menuone,noselect"
 
@@ -39,9 +48,6 @@ vim.cmd("filetype plugin indent on")
 -- Init custom keymap
 local default_bindings = require("common_utils.default_bindings")
 default_bindings.init()
-
-local env_utils = require("common_utils.env")
-env_utils.init()
 
 vim.lsp.enable({"lua_ls"})
 vim.lsp.enable({"clangd", "cmake_ls"})

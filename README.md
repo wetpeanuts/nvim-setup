@@ -42,6 +42,7 @@ Nvim will try to load env variables for the session from `<CWD>/.nvim/.env`
 |----------------------------|---------------|------------------------------------------------------------------|
 | `NVIM_CLANGD_BUILD_DIR`    | `build`       | A directory where clangd will search for `compile_commands.json` |
 | `NVIM_CLANGD_CPP_STANDARD` | `-std=c++23`  | Cpp standard for clangd                                          |
+| `NVIM_USE_TABS`            | `0`           | Use actual tabs instead of spaces when set to `1`                |
 
 ### Use guide
 
