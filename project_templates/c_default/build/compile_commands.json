@@ -1,0 +1,16 @@
+[
+  {
+    "directory": ".",
+    "file": "main.c",
+    "arguments": [
+      "clang",
+      "-std=c11",
+      "-pedantic",
+      "-Wall",
+      "-Wextra",
+      "main.c",
+      "-o",
+      "build/target"
+    ]
+  }
+]

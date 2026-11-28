@@ -1,0 +1,5 @@
+build:
+    .utils/build.sh
+
+run:
+    .utils/run.sh

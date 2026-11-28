@@ -85,3 +85,30 @@ Another `tmux/dev_session_2` creates (or attaches) a session names after CWD wit
 - opencode
 - shell
 
+## Project templates
+
+`initproj` creates a new project directory in the current directory from a template in `project_templates`.
+
+### Use guide
+
+Run the installer from the repo root:
+
+```bash
+$ cd <repo_root>
+$ ./project_templates/install.sh
+```
+
+It writes `~/.config/initproj/project_templates_root` and links `initproj` into `~/.local/bin`, so make sure `~/.local/bin` is on `$PATH`.
+
+Then run it from the directory where the new project should live:
+
+```bash
+$ initproj <project_template> <project_name>
+```
+
+Available templates:
+
+| Template     | Description |
+|--------------|-------------|
+| `c_default`  | Default C project template. Enabled C11 standard for `clangd` + default build/run scripts and `just` recipes |
+
