@@ -32,7 +32,7 @@ Various configs I personally use in my dev environments.
 
 **Notes:**
 
-C3 LSP is built from source: https://github.com/tonis2/lsp.git. Built binary should be placed under $PATH and aliased as `c3-lsp`.
+C3 LSP is built from source: https://github.com/ManuLinares/c3_ls.git. Built binary should be placed under $PATH and aliased as `c3_ls`.
 
 ### Env variables
 
